@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BATTLEGROUNDS MOBILE INDIA | Official Website Clone</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Welcome to the official Battlegrounds Mobile India (BGMI) website clone. Download BGMI, read patch notes, check upcoming esports tournaments, and redeem exclusive gift codes!">
+  <meta name="keywords" content="BGMI, Battlegrounds Mobile India, BGMI Official, Krafton, BGMI Redeem, Erangel, BGMI Esports, BGMI Download">
+  <meta name="author" content="Antigravity Coding Assistant">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Rajdhani:wght@500;600;700&family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Bar / Age Disclaimer Alert -->
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <span><i class="fa-solid fa-triangle-exclamation text-yellow"></i> <strong>Game Responsibly:</strong> Play in moderation. Take frequent breaks and ensure parental consent if under 18.</span>
+      <div class="age-badge">18+</div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo-area">
+        <span class="logo-prefix">BATTLEGROUNDS</span>
+        <span class="logo-main">MOBILE INDIA</span>
+      </a>
+      
+      <nav class="navbar" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="#news" class="nav-link">News</a></li>
+          <li><a href="#maps" class="nav-link">Maps</a></li>
+          <li><a href="#characters" class="nav-link">Characters</a></li>
+          <li><a href="#esports" class="nav-link">Esports</a></li>
+          <li><a href="#redeem" class="nav-link nav-btn-redeem"><i class="fa-solid fa-gift"></i> Redeem Code</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-primary btn-sm btn-skew">
+          <span><i class="fa-solid fa-download"></i> DOWNLOAD</span>
+        </a>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-sub">INDIA'S FAVORITE ULTIMATE BATTLE ROYALE</span>
+        <h1 class="hero-title">WEAR YOUR GEAR<br><span class="text-gradient">DROP IN TODAY!</span></h1>
+        <p class="hero-desc">Experience intense 100-player tactical combat on multiple diverse battlegrounds. Gear up, loot, outsmart, and fight to be the last squad standing in Battlegrounds Mobile India.</p>
+        
+        <div class="hero-ctas">
+          <a href="https://play.google.com/store/apps/details?id=com.pubg.imobile" target="_blank" rel="noopener" class="download-card android-dl">
+            <div class="dl-icon"><i class="fa-brands fa-google-play"></i></div>
+            <div class="dl-text">
+              <span class="dl-sub">GET IT ON</span>
+              <span class="dl-main">Google Play</span>
+            </div>
+          </a>
+          
+          <a href="https://apps.apple.com/in/app/battlegrounds-mobile-india/id1526436837" target="_blank" rel="noopener" class="download-card ios-dl">
+            <div class="dl-icon"><i class="fa-brands fa-apple"></i></div>
+            <div class="dl-text">
+              <span class="dl-sub">Download on the</span>
+              <span class="dl-main">App Store</span>
+            </div>
+          </a>
+          
+          <button class="btn btn-secondary btn-skew" id="watchTrailerBtn">
+            <span><i class="fa-solid fa-play-circle"></i> WATCH TRAILER</span>
+          </button>
+        </div>
+      </div>
+      
+      <div class="hero-visual-card">
+        <div class="badge-live-event">
+          <span class="pulse-dot"></span> NEW UPDATE ACTIVE
+        </div>
+        <img src="assets/images/hero_banner.png" alt="BGMI Hero Battle Group" class="hero-main-img">
+        <div class="visual-card-footer">
+          <div class="stat-box">
+            <span class="stat-val">100M+</span>
+            <span class="stat-lbl">Downloads</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-box">
+            <span class="stat-val">4.6★</span>
+            <span class="stat-lbl">User Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-box">
+            <span class="stat-val">24/7</span>
+            <span class="stat-lbl">Active Servers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & Events Section -->
+  <section class="news-section section-padding" id="news">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">COMMUNITY HUB</span>
+        <h2 class="section-title">NEWS & EVENTS</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="news-tabs">
+        <button class="news-tab-btn active" data-tab="all">ALL UPDATES</button>
+        <button class="news-tab-btn" data-tab="news">NEWS</button>
+        <button class="news-tab-btn" data-tab="events">EVENTS</button>
+        <button class="news-tab-btn" data-tab="patch">PATCH NOTES</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <!-- News Item 1 -->
+        <article class="news-card" data-category="patch">
+          <div class="news-img-wrapper">
+            <div class="news-category">PATCH NOTES</div>
+            <div class="news-overlay"></div>
+            <div class="card-bg-gradient" style="background-image: linear-gradient(135deg, rgba(255,171,0,0.1), rgba(0,0,0,0.8));"></div>
+            <div class="card-placeholder-art"><i class="fa-solid fa-gamepad"></i></div>
+          </div>
+          <div class="news-info">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> May 28, 2026</span>
+            <h3 class="news-card-title">BGMI 4.1 Update Patch Notes: The Shadow Force Returns</h3>
+            <p class="news-card-excerpt">Discover major changes in the latest 4.1 Update! Featuring tactical stealth tools, high-speed jetpacks, and a revised cybernetic Erangel layout.</p>
+            <a href="#" class="btn-text">READ PATCH NOTES <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <!-- News Item 2 -->
+        <article class="news-card" data-category="events">
+          <div class="news-img-wrapper">
+            <div class="news-category">HOT EVENT</div>
+            <div class="news-overlay"></div>
+            <div class="card-bg-gradient" style="background-image: linear-gradient(135deg, rgba(0,242,254,0.1), rgba(0,0,0,0.8));"></div>
+            <div class="card-placeholder-art"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          </div>
+          <div class="news-info">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> May 25, 2026</span>
+            <h3 class="news-card-title">India Series Open Registration is Now Live!</h3>
+            <p class="news-card-excerpt">Assemble your ultimate squad! Register for the BGMI India Series 2026 Open Bracket and battle for the enormous ₹2 Crore prize pool.</p>
+            <a href="#" class="btn-text">REGISTER NOW <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <!-- News Item 3 -->
+        <article class="news-card" data-category="news">
+          <div class="news-img-wrapper">
+            <div class="news-category">NEWS</div>
+            <div class="news-overlay"></div>
+            <div class="card-bg-gradient" style="background-image: linear-gradient(135deg, rgba(231,76,60,0.1), rgba(0,0,0,0.8));"></div>
+            <div class="card-placeholder-art"><i class="fa-solid fa-shield-halved"></i></div>
+          </div>
+          <div class="news-info">
+            <span class="news-date"><i class="fa-regular fa-calendar"></i> May 20, 2026</span>
+            <h3 class="news-card-title">Anti-Cheat System Report: 150,000 Accounts Banned</h3>
+            <p class="news-card-excerpt">Our zero-tolerance policy against unfair gameplay continues. Read our weekly anti-cheat report detailing our latest security detection upgrades.</p>
+            <a href="#" class="btn-text">READ DETAILS <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Map Explorer Section -->
+  <section class="maps-section section-padding" id="maps">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">TACTICAL ARENAS</span>
+        <h2 class="section-title">EXPLORE THE BATTLEGROUNDS</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="map-explorer-layout">
+        <!-- Map Sidebar Selectors -->
+        <div class="map-sidebar">
+          <button class="map-select-btn active" data-map="erangel">
+            <span class="map-btn-num">01</span>
+            <span class="map-btn-name">ERANGEL</span>
+          </button>
+          
+          <button class="map-select-btn" data-map="miramar">
+            <span class="map-btn-num">02</span>
+            <span class="map-btn-name">MIRAMAR</span>
+          </button>
+          
+          <button class="map-select-btn" data-map="sanhok">
+            <span class="map-btn-num">03</span>
+            <span class="map-btn-name">SANHOK</span>
+          </button>
+          
+          <button class="map-select-btn" data-map="vikendi">
+            <span class="map-btn-num">04</span>
+            <span class="map-btn-name">VIKENDI</span>
+          </button>
+        </div>
+
+        <!-- Map Active Display Panel -->
+        <div class="map-display-panel" id="mapDisplayPanel">
+          <div class="map-visual-area" id="mapVisualArea">
+            <div class="grid-scanning-lines"></div>
+            <!-- Custom UI representation of map details -->
+            <div class="map-tech-hud">
+              <div class="hud-box">
+                <span class="hud-label">COORDS</span>
+                <span class="hud-val" id="hudCoords">45° N, 12° E</span>
+              </div>
+              <div class="hud-box">
+                <span class="hud-label">WEATHER</span>
+                <span class="hud-val" id="hudWeather">DYNAMIC FOG</span>
+              </div>
+            </div>
+            
+            <div class="map-radial-glow"></div>
+            <div class="map-icon-silhouette" id="mapIconSilhouette">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+          </div>
+
+          <div class="map-content-area">
+            <h3 class="map-title" id="mapTitle">ERANGEL</h3>
+            <p class="map-desc" id="mapDesc">An 8x8 km military island occupied by Soviet forces, Erangel features open grasslands, dense forests, rolling hills, and urban city complexes. The most iconic tactical battlefield of all time.</p>
+            
+            <div class="map-stats-grid">
+              <div class="map-stat-card">
+                <span class="stat-card-title">SIZE</span>
+                <span class="stat-card-val" id="mapStatSize">8x8 KM</span>
+              </div>
+              <div class="map-stat-card">
+                <span class="stat-card-title">TERRAIN</span>
+                <span class="stat-card-val" id="mapStatTerrain">FOREST & GRASS</span>
+              </div>
+              <div class="map-stat-card">
+                <span class="stat-card-title">SPEED</span>
+                <span class="stat-card-val" id="mapStatSpeed">MEDIUM PACE</span>
+              </div>
+            </div>
+
+            <div class="hotdrops-area">
+              <h4 class="hotdrops-title"><i class="fa-solid fa-fire text-yellow"></i> TACTICAL HOT DROPS</h4>
+              <div class="hotdrops-list" id="hotdropsList">
+                <span class="hotdrop-badge">Pochinki</span>
+                <span class="hotdrop-badge">Military Base</span>
+                <span class="hotdrop-badge">School</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Character Showcase Section -->
+  <section class="characters-section section-padding" id="characters">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">ELITE COMBATANTS</span>
+        <h2 class="section-title">MEET THE SPECIALISTS</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="character-showcase-layout">
+        <!-- Interactive UI selector -->
+        <div class="char-selector-panel">
+          <div class="char-thumb-card active" data-char="victor">
+            <div class="char-thumb-avatar char-avatar-victor">V</div>
+            <div class="char-thumb-meta">
+              <span class="char-thumb-title">VICTOR</span>
+              <span class="char-thumb-role">Submachine Specialist</span>
+            </div>
+          </div>
+
+          <div class="char-thumb-card" data-char="sara">
+            <div class="char-thumb-avatar char-avatar-sara">S</div>
+            <div class="char-thumb-meta">
+              <span class="char-thumb-title">SARA</span>
+              <span class="char-thumb-role">Vehicle Mechanic</span>
+            </div>
+          </div>
+
+          <div class="char-thumb-card" data-char="carlo">
+            <div class="char-thumb-avatar char-avatar-carlo">C</div>
+            <div class="char-thumb-meta">
+              <span class="char-thumb-title">CARLO</span>
+              <span class="char-thumb-role">Bounty Hunter</span>
+            </div>
+          </div>
+
+          <div class="char-thumb-card" data-char="sophia">
+            <div class="char-thumb-avatar char-avatar-sophia">P</div>
+            <div class="char-thumb-meta">
+              <span class="char-thumb-title">SOPHIA</span>
+              <span class="char-thumb-role">Cyber Tech Specialist</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selected Character Display Panel -->
+        <div class="char-main-panel" id="charMainPanel">
+          <div class="char-visual">
+            <div class="char-hud-corners"></div>
+            <!-- Dynamic Vector Character Emblem -->
+            <div class="char-emblem" id="charEmblem">
+              <i class="fa-solid fa-gun"></i>
+            </div>
+            <div class="char-hologram-glow"></div>
+          </div>
+
+          <div class="char-details">
+            <div class="char-identity">
+              <span class="char-role-badge" id="charRoleBadge">SUBMACHINE GUN EXPERT</span>
+              <h3 class="char-name" id="charName">VICTOR</h3>
+              <p class="char-bio" id="charBio">A battle-hardened war veteran who is a master with submachine guns. Victor reduces the reload speed of submachine guns when deployed in combat zones.</p>
+            </div>
+
+            <div class="char-stats">
+              <h4 class="char-stats-title">COMBAT EVALUATION</h4>
+              
+              <!-- Stat Item 1 -->
+              <div class="char-stat-bar-group">
+                <div class="stat-bar-header">
+                  <span class="stat-bar-name">TACTICAL PROFICIENCY</span>
+                  <span class="stat-bar-val" id="statTacticalVal">85%</span>
+                </div>
+                <div class="stat-bar-bg">
+                  <div class="stat-bar-fill fill-yellow" id="statTacticalFill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <!-- Stat Item 2 -->
+              <div class="char-stat-bar-group">
+                <div class="stat-bar-header">
+                  <span class="stat-bar-name">AGILITY & MOVEMENT</span>
+                  <span class="stat-bar-val" id="statAgilityVal">65%</span>
+                </div>
+                <div class="stat-bar-bg">
+                  <div class="stat-bar-fill fill-yellow" id="statAgilityFill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <!-- Stat Item 3 -->
+              <div class="char-stat-bar-group">
+                <div class="stat-bar-header">
+                  <span class="stat-bar-name">COMBAT SURVIVABILITY</span>
+                  <span class="stat-bar-val" id="statSurvivalVal">75%</span>
+                </div>
+                <div class="stat-bar-bg">
+                  <div class="stat-bar-fill fill-yellow" id="statSurvivalFill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <!-- Stat Item 4 -->
+              <div class="char-stat-bar-group">
+                <div class="stat-bar-header">
+                  <span class="stat-bar-name">VEHICLE HANDLING</span>
+                  <span class="stat-bar-val" id="statVehicleVal">40%</span>
+                </div>
+                <div class="stat-bar-bg">
+                  <div class="stat-bar-fill fill-yellow" id="statVehicleFill" style="width: 40%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Redeem Code Section -->
+  <section class="redeem-section section-padding" id="redeem">
+    <div class="redeem-background-mesh"></div>
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">EXCLUSIVE REWARDS</span>
+        <h2 class="section-title">REDEEM GIFT CODES</h2>
+        <div class="title-bar"></div>
+        <p class="section-subtitle">Got a secret promotional coupon code? Enter it below along with your Character ID to unlock exclusive crates, skins, or weapons directly onto your account!</p>
+      </div>
+
+      <div class="redeem-card">
+        <div class="card-inner-glow"></div>
+        <form class="redeem-form" id="redeemForm">
+          <div class="form-group">
+            <label for="charId" class="form-label"><i class="fa-solid fa-id-card"></i> CHARACTER ID</label>
+            <input type="text" id="charId" class="form-control" placeholder="e.g. 5123456789" required autocomplete="off">
+            <span class="form-helper">Ensure this matches your ingame profile numerical ID.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="redeemCode" class="form-label"><i class="fa-solid fa-ticket"></i> REDEMPTION CODE</label>
+            <input type="text" id="redeemCode" class="form-control uppercase-input" placeholder="e.g. BGMI2026" required autocomplete="off">
+            <span class="form-helper">Enter promotional codes here (Try: <strong>BGMI2026</strong>, <strong>EPICSKIN</strong>, or <strong>FREEUC</strong>).</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-skew btn-glow-orange">
+            <span>REDEEM REWARD <i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Esports Arena Section -->
+  <section class="esports-section section-padding" id="esports">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">LEAGUE OF CHAMPIONS</span>
+        <h2 class="section-title">ESPORTS ARENA</h2>
+        <div class="title-bar"></div>
+      </div>
+
+      <div class="esports-layout">
+        <!-- Tournament Schedule -->
+        <div class="esports-schedule">
+          <h3 class="esports-sub-title"><i class="fa-solid fa-calendar-check text-yellow"></i> UPCOMING SCHEDULE</h3>
+          
+          <div class="tournament-match-card">
+            <div class="tournament-badge">INDIA SERIES</div>
+            <div class="match-time">MAY 30, 2026 - 18:00 IST</div>
+            <div class="match-teams-vs">
+              <span class="team-name">TEAM SOUL</span>
+              <span class="vs-badge">VS</span>
+              <span class="team-name">GODLIKE ESPORTS</span>
+            </div>
+            <div class="match-details">Semi-Finals | Group A Selection | Map: Erangel</div>
+            <div class="match-footer">
+              <span class="live-dot-pulse"></span> LIVE BROADCAST
+            </div>
+          </div>
+
+          <div class="tournament-match-card">
+            <div class="tournament-badge secondary">PRO CUP</div>
+            <div class="match-time">JUNE 05, 2026 - 15:00 IST</div>
+            <div class="match-teams-vs">
+              <span class="team-name">GLOBAL ESPORTS</span>
+              <span class="vs-badge">VS</span>
+              <span class="team-name">TEAM XSPARK</span>
+            </div>
+            <div class="match-details">Grand Finals | Stage 1 | Map: Miramar</div>
+            <div class="match-footer">
+              <span class="upcoming-indicator"><i class="fa-regular fa-clock"></i> REMINDER SET</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Esports Leaderboards -->
+        <div class="esports-leaderboard">
+          <h3 class="esports-sub-title"><i class="fa-solid fa-trophy text-yellow"></i> SEASON STANDINGS</h3>
+          
+          <div class="leaderboard-table-wrapper">
+            <table class="leaderboard-table">
+              <thead>
+                <tr>
+                  <th class="text-center">RANK</th>
+                  <th>TEAM</th>
+                  <th class="text-center">WWCD</th>
+                  <th class="text-center">FINISHES</th>
+                  <th class="text-center">TOTAL PTS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="rank-first">
+                  <td class="text-center rank-num">1</td>
+                  <td class="team-meta-col">
+                    <span class="team-color-indicator color-soul"></span>
+                    <span class="team-full-name">Team Soul</span>
+                  </td>
+                  <td class="text-center">4</td>
+                  <td class="text-center">92</td>
+                  <td class="text-center text-bold font-hud text-yellow">158</td>
+                </tr>
+                <tr class="rank-second">
+                  <td class="text-center rank-num">2</td>
+                  <td class="team-meta-col">
+                    <span class="team-color-indicator color-godlike"></span>
+                    <span class="team-full-name">GodLike Esports</span>
+                  </td>
+                  <td class="text-center">3</td>
+                  <td class="text-center">88</td>
+                  <td class="text-center text-bold font-hud text-blue">144</td>
+                </tr>
+                <tr class="rank-third">
+                  <td class="text-center rank-num">3</td>
+                  <td class="team-meta-col">
+                    <span class="team-color-indicator color-xspark"></span>
+                    <span class="team-full-name">Team XSpark</span>
+                  </td>
+                  <td class="text-center">2</td>
+                  <td class="text-center">74</td>
+                  <td class="text-center text-bold font-hud">120</td>
+                </tr>
+                <tr>
+                  <td class="text-center rank-num">4</td>
+                  <td class="team-meta-col">
+                    <span class="team-color-indicator color-ge"></span>
+                    <span class="team-full-name">Global Esports</span>
+                  </td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">69</td>
+                  <td class="text-center text-bold font-hud">102</td>
+                </tr>
+                <tr>
+                  <td class="text-center rank-num">5</td>
+                  <td class="team-meta-col">
+                    <span class="team-color-indicator color-revenant"></span>
+                    <span class="team-full-name">Revenant Esports</span>
+                  </td>
+                  <td class="text-center">1</td>
+                  <td class="text-center">55</td>
+                  <td class="text-center text-bold font-hud">89</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Call-to-Action Panel -->
+  <section class="download-cta-section" id="download">
+    <div class="download-cta-mesh"></div>
+    <div class="container cta-flex-container">
+      <div class="cta-text-side">
+        <h2 class="cta-main-title">GET READY TO DROP IN!</h2>
+        <p class="cta-desc">Join millions of players in India's ultimate tactical mobile battle royale. Available completely free on both iOS and Android platforms.</p>
+      </div>
+      <div class="cta-buttons-side">
+        <a href="https://play.google.com/store/apps/details?id=com.pubg.imobile" target="_blank" rel="noopener" class="dl-app-btn">
+          <i class="fa-brands fa-google-play"></i>
+          <div class="btn-lbls">
+            <span class="lbl-small">GET IT ON</span>
+            <span class="lbl-large">Google Play</span>
+          </div>
+        </a>
+
+        <a href="https://apps.apple.com/in/app/battlegrounds-mobile-india/id1526436837" target="_blank" rel="noopener" class="dl-app-btn">
+          <i class="fa-brands fa-apple"></i>
+          <div class="btn-lbls">
+            <span class="lbl-small">Download on the</span>
+            <span class="lbl-large">App Store</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="main-footer">
+    <div class="container footer-top">
+      <div class="footer-brand-side">
+        <div class="footer-logo">BATTLEGROUNDS MOBILE INDIA</div>
+        <p class="footer-about">An intense, high-fidelity battle royale mobile game developed and published by Krafton. Experience top-tier military gunplay and tactical team-based mechanics.</p>
+        <div class="social-links-row">
+          <a href="https://www.youtube.com/c/BATTLEGROUNDSMOBILEINDIA" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.instagram.com/battlegroundsmobilein_official" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/BattlegroundsMobileIN" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://twitter.com/BGMI_official" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-column">
+        <h4 class="footer-col-title">NAVIGATION</h4>
+        <ul class="footer-links-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#news">News & Events</a></li>
+          <li><a href="#maps">Battlefields</a></li>
+          <li><a href="#characters">Characters</a></li>
+          <li><a href="#redeem">Redeem Code</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-column">
+        <h4 class="footer-col-title">SUPPORT</h4>
+        <ul class="footer-links-list">
+          <li><a href="#">Customer Service</a></li>
+          <li><a href="#">System Requirements</a></li>
+          <li><a href="#">Game Rules</a></li>
+          <li><a href="#">Anti-Cheat System</a></li>
+          <li><a href="#">Parental Advisory</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-column">
+        <h4 class="footer-col-title">DEVELOPER</h4>
+        <div class="krafton-logo-box">
+          <!-- Mock visual box representing Krafton -->
+          <span class="k-letter">K</span>
+          <span class="k-label">KRAFTON</span>
+        </div>
+        <p class="krafton-meta">Krafton, Inc. is a collective of independent game development studios based in South Korea, renowned for PUBG: Battlegrounds and Battlegrounds Mobile India.</p>
+      </div>
+    </div>
+
+    <!-- 18+ Advisories / Guidelines -->
+    <div class="container gaming-advisory-container">
+      <div class="gaming-advisory-box">
+        <div class="advisory-icon">18+</div>
+        <div class="advisory-texts">
+          <strong>VIRTUAL WORLD DISCLAIMER:</strong> This is a simulation game set in a virtual battlefield. It does not represent real-world events, locations, or weapons. Play responsibly.
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom copyright -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <div class="copyright-txt">
+          &copy; 2026 KRAFTON, Inc. All rights reserved. BATTLEGROUNDS MOBILE INDIA is a registered trademark of Krafton.
+        </div>
+        <div class="policy-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Trailer Modal -->
+  <div class="video-modal-overlay" id="videoModal">
+    <div class="video-modal-container">
+      <button class="video-close-btn" id="closeVideoBtn"><i class="fa-solid fa-xmark"></i></button>
+      <div class="video-responsive-wrapper">
+        <!-- Embedded YouTube trailer for BGMI (highly professional official trailer) -->
+        <iframe id="trailerIframe" width="560" height="315" src="" title="BGMI Official Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Redeem Reward Success Modal -->
+  <div class="redeem-modal-overlay" id="redeemModal">
+    <div class="redeem-modal-content">
+      <div class="gacha-sunburst"></div>
+      
+      <div class="redeem-modal-header">
+        <div class="neon-tech-header">SYSTEM ALERT</div>
+        <h3>REDEMPTION SUCCESSFUL</h3>
+      </div>
+      
+      <div class="redeem-reward-display">
+        <div class="crate-glow-wrapper">
+          <div class="supply-crate-icon" id="rewardCrateIcon">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+        </div>
+        
+        <div class="reward-meta-box">
+          <span class="reward-rarity-badge" id="rewardRarity">LEGENDARY REWARD</span>
+          <h4 class="reward-title" id="rewardTitle">Golden Warrior Outfit</h4>
+          <p class="reward-desc" id="rewardDesc">Sent directly to your inbox for character ID: <span id="rewardCharId">5123456789</span></p>
+        </div>
+      </div>
+
+      <div class="redeem-modal-actions">
+        <button class="btn btn-primary btn-skew" id="claimRewardBtn">
+          <span>CLAIM REWARD <i class="fa-solid fa-check"></i></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="main.js"></script>
+</body>
+</html>
